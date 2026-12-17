@@ -16,7 +16,7 @@ Een toegankelijke en informative gemeente website gemaakt voor Zaanstad en ontwo
 - **Source files**: [src](src/)
 - **Wireframe**: [Wireframe](attachments/wireframe.jpg)
 - **User stories**: [TBA]()
-- **Technisch ontwerp**: [TBA]()
+- **Technisch ontwerp**: [Technisch ontwerp](technischontwerp.md)
 
 ## Klanteisen
 
